@@ -1,0 +1,1 @@
+Total Sales Amount:([[{'Dept': 'Software', 'SalesAmmount': '5000'}], [{'Dept': 'Marketing', 'SalesAmmount': '3000'}], [{'Dept': 'Software', 'SalesAmmount': '7500'}], [{'Dept': 'Marketing', 'SalesAmmount': '4000'}]], 19500)
